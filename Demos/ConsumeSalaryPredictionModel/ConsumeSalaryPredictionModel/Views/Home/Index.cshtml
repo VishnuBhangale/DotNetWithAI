@@ -1,0 +1,111 @@
+﻿@model ConsumeSalaryPredictionModel.Models.SalaryData
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .form-container {
+            max-width: 500px;
+            margin: 40px auto;
+            padding: 25px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-family: Arial, sans-serif;
+        }
+
+        .form-group {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+            .form-group label {
+                width: 200px;
+                font-weight: bold;
+            }
+
+            .form-group input {
+                flex: 1;
+                min-width: 0;
+                padding: 8px;
+                border: 1px solid #ccc;
+                border-radius: 4px;
+            }
+
+        .form-actions {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 10px 25px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+            button:hover {
+                background-color: #0056b3;
+            }
+
+        @@media (max-width: 480px) {
+            .form-group {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 6px;
+            }
+
+                .form-group label {
+                    width: auto;
+                }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <h2 style="text-align:center;">Salary Prediction</h2>
+
+        <form asp-controller="Home" asp-action="Index" method="post">
+            <div class="form-group">
+                <label for="YearsExperience">Years of Experience:</label>
+                <input type="number" id="YearsExperience"
+                       name="Experience" step="0.1" required />
+            </div>
+
+            <div class="form-group">
+                <label for="SkillScore">Skill Score:</label>
+                <input type="number" id="SkillScore"
+                       name="SkillScore" step="0.1" required />
+            </div>
+
+            <div class="form-group">
+                <label for="CertificationCount">Certification Count:</label>
+                <input type="number" id="CertificationCount"
+                       name="CertificationCount" step="1" required />
+            </div>
+
+            <div class="form-group">
+                <label for="CommunicationScore">Communication Score:</label>
+                <input type="number" id="CommunicationScore"
+                       name="CommunicationScore" step="0.1" required />
+            </div>
+
+            <div class="form-group">
+                <label for="ProjectsCompleted">Projects Completed:</label>
+                <input type="number" id="ProjectsCompleted"
+                       name="ProjectsCompleted" step="1" required />
+            </div>
+
+            <div class="form-actions">
+                <button type="submit">Predict Salary</button>
+            </div>
+        </form>
+       
+            <h2>Predicted Salary is: @Model.Salary</h2>
+        
+    </div>
+
+</body>
+</html>
