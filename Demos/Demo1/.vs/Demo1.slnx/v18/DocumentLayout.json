@@ -1,0 +1,180 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Vishnu\\AIForDotNet\\Demo1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B70EF4FA-8D1C-D79B-95D2-37981C8D2280}|Demo1\\Demo1.csproj|c:\\vishnu\\aifordotnet\\demo1\\demo1\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B70EF4FA-8D1C-D79B-95D2-37981C8D2280}|Demo1\\Demo1.csproj|solutionrelative:demo1\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70EF4FA-8D1C-D79B-95D2-37981C8D2280}|Demo1\\Demo1.csproj|c:\\vishnu\\aifordotnet\\demo1\\demo1\\repositories\\iproductrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B70EF4FA-8D1C-D79B-95D2-37981C8D2280}|Demo1\\Demo1.csproj|solutionrelative:demo1\\repositories\\iproductrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70EF4FA-8D1C-D79B-95D2-37981C8D2280}|Demo1\\Demo1.csproj|c:\\vishnu\\aifordotnet\\demo1\\demo1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B70EF4FA-8D1C-D79B-95D2-37981C8D2280}|Demo1\\Demo1.csproj|solutionrelative:demo1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70EF4FA-8D1C-D79B-95D2-37981C8D2280}|Demo1\\Demo1.csproj|c:\\vishnu\\aifordotnet\\demo1\\demo1\\repositories\\iproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B70EF4FA-8D1C-D79B-95D2-37981C8D2280}|Demo1\\Demo1.csproj|solutionrelative:demo1\\repositories\\iproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70EF4FA-8D1C-D79B-95D2-37981C8D2280}|Demo1\\Demo1.csproj|c:\\vishnu\\aifordotnet\\demo1\\demo1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B70EF4FA-8D1C-D79B-95D2-37981C8D2280}|Demo1\\Demo1.csproj|solutionrelative:demo1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70EF4FA-8D1C-D79B-95D2-37981C8D2280}|Demo1\\Demo1.csproj|c:\\vishnu\\aifordotnet\\demo1\\demo1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B70EF4FA-8D1C-D79B-95D2-37981C8D2280}|Demo1\\Demo1.csproj|solutionrelative:demo1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70EF4FA-8D1C-D79B-95D2-37981C8D2280}|Demo1\\Demo1.csproj|c:\\vishnu\\aifordotnet\\demo1\\demo1\\datamodel\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B70EF4FA-8D1C-D79B-95D2-37981C8D2280}|Demo1\\Demo1.csproj|solutionrelative:demo1\\datamodel\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70EF4FA-8D1C-D79B-95D2-37981C8D2280}|Demo1\\Demo1.csproj|c:\\vishnu\\aifordotnet\\demo1\\demo1\\dbcontext\\companycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B70EF4FA-8D1C-D79B-95D2-37981C8D2280}|Demo1\\Demo1.csproj|solutionrelative:demo1\\dbcontext\\companycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70EF4FA-8D1C-D79B-95D2-37981C8D2280}|Demo1\\Demo1.csproj|c:\\vishnu\\aifordotnet\\demo1\\demo1\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B70EF4FA-8D1C-D79B-95D2-37981C8D2280}|Demo1\\Demo1.csproj|solutionrelative:demo1\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IProductRepo.cs",
+              "DocumentMoniker": "C:\\Vishnu\\AIForDotNet\\Demo1\\Demo1\\Repositories\\IProductRepo.cs",
+              "RelativeDocumentMoniker": "Demo1\\Repositories\\IProductRepo.cs",
+              "ToolTip": "C:\\Vishnu\\AIForDotNet\\Demo1\\Demo1\\Repositories\\IProductRepo.cs",
+              "RelativeToolTip": "Demo1\\Repositories\\IProductRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T13:19:34.348Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IProduct.cs",
+              "DocumentMoniker": "C:\\Vishnu\\AIForDotNet\\Demo1\\Demo1\\Repositories\\IProduct.cs",
+              "RelativeDocumentMoniker": "Demo1\\Repositories\\IProduct.cs",
+              "ToolTip": "C:\\Vishnu\\AIForDotNet\\Demo1\\Demo1\\Repositories\\IProduct.cs",
+              "RelativeToolTip": "Demo1\\Repositories\\IProduct.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T13:18:21.922Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Vishnu\\AIForDotNet\\Demo1\\Demo1\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Demo1\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Vishnu\\AIForDotNet\\Demo1\\Demo1\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Demo1\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwDEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T11:09:56.92Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CompanyContext.cs",
+              "DocumentMoniker": "C:\\Vishnu\\AIForDotNet\\Demo1\\Demo1\\DbContext\\CompanyContext.cs",
+              "RelativeDocumentMoniker": "Demo1\\DbContext\\CompanyContext.cs",
+              "ToolTip": "C:\\Vishnu\\AIForDotNet\\Demo1\\Demo1\\DbContext\\CompanyContext.cs",
+              "RelativeToolTip": "Demo1\\DbContext\\CompanyContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T10:50:10.292Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Products.cs",
+              "DocumentMoniker": "C:\\Vishnu\\AIForDotNet\\Demo1\\Demo1\\DataModel\\Products.cs",
+              "RelativeDocumentMoniker": "Demo1\\DataModel\\Products.cs",
+              "ToolTip": "C:\\Vishnu\\AIForDotNet\\Demo1\\Demo1\\DataModel\\Products.cs",
+              "RelativeToolTip": "Demo1\\DataModel\\Products.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T10:46:18.719Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Vishnu\\AIForDotNet\\Demo1\\Demo1\\appsettings.json",
+              "RelativeDocumentMoniker": "Demo1\\appsettings.json",
+              "ToolTip": "C:\\Vishnu\\AIForDotNet\\Demo1\\Demo1\\appsettings.json",
+              "RelativeToolTip": "Demo1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-12T10:42:01.087Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Vishnu\\AIForDotNet\\Demo1\\Demo1\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Demo1\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Vishnu\\AIForDotNet\\Demo1\\Demo1\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Demo1\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-11T14:23:38.737Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TestController.cs",
+              "DocumentMoniker": "C:\\Vishnu\\AIForDotNet\\Demo1\\Demo1\\Controllers\\TestController.cs",
+              "RelativeDocumentMoniker": "Demo1\\Controllers\\TestController.cs",
+              "ToolTip": "C:\\Vishnu\\AIForDotNet\\Demo1\\Demo1\\Controllers\\TestController.cs",
+              "RelativeToolTip": "Demo1\\Controllers\\TestController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T14:19:03.591Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Vishnu\\AIForDotNet\\Demo1\\Demo1\\Program.cs",
+              "RelativeDocumentMoniker": "Demo1\\Program.cs",
+              "ToolTip": "C:\\Vishnu\\AIForDotNet\\Demo1\\Demo1\\Program.cs",
+              "RelativeToolTip": "Demo1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T14:17:54.815Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

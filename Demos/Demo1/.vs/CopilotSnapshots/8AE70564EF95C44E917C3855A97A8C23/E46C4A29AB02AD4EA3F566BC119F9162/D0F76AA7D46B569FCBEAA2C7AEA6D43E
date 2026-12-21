@@ -1,0 +1,36 @@
+﻿using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
+
+namespace Demo1.Controllers
+{
+    [Route("api/[controller]")]
+    [ApiController]
+    public class TestController : ControllerBase
+    {
+        [HttpGet]
+        public IActionResult GetString()
+        {
+            return Ok("Hello, World!");
+        }
+
+        [HttpPost]
+        public IActionResult Create([FromBody] TestRequest request)
+        {
+            return Ok(request);
+        }
+
+        [HttpPut("{id:int}")]
+        public IActionResult Update(int id, [FromBody] TestRequest request)
+        {
+            return Ok(new { id, request.Message });
+        }
+
+        [HttpDelete("{id:int}")]
+        public IActionResult Delete(int id)
+        {
+            return NoContent();
+        }
+    }
+
+    public record TestRequest(string Message);
+}
